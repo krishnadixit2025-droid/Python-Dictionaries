@@ -68,3 +68,6 @@ def student_management_system():
 
 if __name__ == "__main__":
     student_management_system()
+
+    <img width="1062" height="720" alt="Screenshot 2026-06-16 105212" src="https://github.com/user-attachments/assets/7e927d62-e932-4c24-821b-c3f432c12273" />
+
